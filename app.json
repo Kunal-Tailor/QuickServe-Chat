@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "QuickServe Chat",
+    "slug": "quickserve-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "quickservechat",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.quickserve.chat",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "CAMERA"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.quickserve.chat",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "QuickServe Chat needs location to match nearby providers.",
+        "NSCameraUsageDescription": "QuickServe Chat needs camera access for profile and job photos.",
+        "NSPhotoLibraryUsageDescription": "QuickServe Chat needs photos for profile and job images."
+      }
+    },
+    "plugins": ["expo-location", "expo-notifications", "expo-image-picker"]
+  }
+}
